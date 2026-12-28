@@ -1,4 +1,4 @@
-# Low Birth Weight Prediction Using Logistic Regression in R
+# Low Birth Weight Prediction Using Logistic Regression
 
 ## Introduction
 
